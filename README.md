@@ -8,9 +8,9 @@
 
 ## Preview
 
-![Overview & KPIs](screenshots/BigFlow-NIDS_02_Overview_and_KPIs.png)
+![Project Brief](screenshots/BigFlow-NIDS_01_Project_Brief.png)
 
-![Final Synthesis](screenshots/BigFlow-NIDS_11_Final_Synthesis.png)
+![Overview & KPIs](screenshots/BigFlow-NIDS_02_Overview_and_KPIs.png)
 
 Explore all 17 UI views in the [`screenshots/`](screenshots/) gallery.
 
