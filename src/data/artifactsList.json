@@ -1,0 +1,1746 @@
+[
+  {
+    "name": "dataset_config.json",
+    "extension": ".json",
+    "size": "761.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/configs/dataset_config.json",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "BigFlow-NIDS-V2.csv",
+    "extension": ".csv",
+    "size": "13.03 GB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/csv/BigFlow-NIDS-V2.csv",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_0.parquet",
+    "extension": ".parquet",
+    "size": "29.52 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_0.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_1.parquet",
+    "extension": ".parquet",
+    "size": "39.02 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_1.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_10.parquet",
+    "extension": ".parquet",
+    "size": "60.31 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_10.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_11.parquet",
+    "extension": ".parquet",
+    "size": "34.05 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_11.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_12.parquet",
+    "extension": ".parquet",
+    "size": "38.60 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_12.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_13.parquet",
+    "extension": ".parquet",
+    "size": "37.95 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_13.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_14.parquet",
+    "extension": ".parquet",
+    "size": "36.48 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_14.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_15.parquet",
+    "extension": ".parquet",
+    "size": "59.99 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_15.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_16.parquet",
+    "extension": ".parquet",
+    "size": "54.50 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_16.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_17.parquet",
+    "extension": ".parquet",
+    "size": "32.60 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_17.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_18.parquet",
+    "extension": ".parquet",
+    "size": "39.29 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_18.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_19.parquet",
+    "extension": ".parquet",
+    "size": "33.02 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_19.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_2.parquet",
+    "extension": ".parquet",
+    "size": "35.95 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_2.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_20.parquet",
+    "extension": ".parquet",
+    "size": "46.84 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_20.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_21.parquet",
+    "extension": ".parquet",
+    "size": "59.54 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_21.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_22.parquet",
+    "extension": ".parquet",
+    "size": "39.86 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_22.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_23.parquet",
+    "extension": ".parquet",
+    "size": "36.26 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_23.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_24.parquet",
+    "extension": ".parquet",
+    "size": "40.77 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_24.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_25.parquet",
+    "extension": ".parquet",
+    "size": "31.36 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_25.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_26.parquet",
+    "extension": ".parquet",
+    "size": "58.89 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_26.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_27.parquet",
+    "extension": ".parquet",
+    "size": "59.83 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_27.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_28.parquet",
+    "extension": ".parquet",
+    "size": "30.70 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_28.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_29.parquet",
+    "extension": ".parquet",
+    "size": "41.00 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_29.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_3.parquet",
+    "extension": ".parquet",
+    "size": "40.51 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_3.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_30.parquet",
+    "extension": ".parquet",
+    "size": "33.52 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_30.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_31.parquet",
+    "extension": ".parquet",
+    "size": "42.71 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_31.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_32.parquet",
+    "extension": ".parquet",
+    "size": "60.07 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_32.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_33.parquet",
+    "extension": ".parquet",
+    "size": "45.37 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_33.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_34.parquet",
+    "extension": ".parquet",
+    "size": "35.01 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_34.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_35.parquet",
+    "extension": ".parquet",
+    "size": "40.56 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_35.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_36.parquet",
+    "extension": ".parquet",
+    "size": "30.71 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_36.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_37.parquet",
+    "extension": ".parquet",
+    "size": "54.70 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_37.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_38.parquet",
+    "extension": ".parquet",
+    "size": "62.84 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_38.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_39.parquet",
+    "extension": ".parquet",
+    "size": "31.62 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_39.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_4.parquet",
+    "extension": ".parquet",
+    "size": "59.42 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_4.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_40.parquet",
+    "extension": ".parquet",
+    "size": "38.27 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_40.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_41.parquet",
+    "extension": ".parquet",
+    "size": "36.52 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_41.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_42.parquet",
+    "extension": ".parquet",
+    "size": "39.57 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_42.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_43.parquet",
+    "extension": ".parquet",
+    "size": "59.74 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_43.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_44.parquet",
+    "extension": ".parquet",
+    "size": "50.59 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_44.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_45.parquet",
+    "extension": ".parquet",
+    "size": "33.94 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_45.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_46.parquet",
+    "extension": ".parquet",
+    "size": "39.92 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_46.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_47.parquet",
+    "extension": ".parquet",
+    "size": "31.33 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_47.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_48.parquet",
+    "extension": ".parquet",
+    "size": "50.80 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_48.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_49.parquet",
+    "extension": ".parquet",
+    "size": "59.51 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_49.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_5.parquet",
+    "extension": ".parquet",
+    "size": "48.69 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_5.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_50.parquet",
+    "extension": ".parquet",
+    "size": "35.89 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_50.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_51.parquet",
+    "extension": ".parquet",
+    "size": "37.96 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_51.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_52.parquet",
+    "extension": ".parquet",
+    "size": "38.98 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_52.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_53.parquet",
+    "extension": ".parquet",
+    "size": "34.79 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_53.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_54.parquet",
+    "extension": ".parquet",
+    "size": "59.99 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_54.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_55.parquet",
+    "extension": ".parquet",
+    "size": "56.15 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_55.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_56.parquet",
+    "extension": ".parquet",
+    "size": "32.04 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_56.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_57.parquet",
+    "extension": ".parquet",
+    "size": "40.26 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_57.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_58.parquet",
+    "extension": ".parquet",
+    "size": "32.24 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_58.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_59.parquet",
+    "extension": ".parquet",
+    "size": "45.73 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_59.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_6.parquet",
+    "extension": ".parquet",
+    "size": "34.34 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_6.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_60.parquet",
+    "extension": ".parquet",
+    "size": "59.34 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_60.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_61.parquet",
+    "extension": ".parquet",
+    "size": "41.48 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_61.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_62.parquet",
+    "extension": ".parquet",
+    "size": "35.68 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_62.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_63.parquet",
+    "extension": ".parquet",
+    "size": "40.94 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_63.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_64.parquet",
+    "extension": ".parquet",
+    "size": "30.84 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_64.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_65.parquet",
+    "extension": ".parquet",
+    "size": "57.74 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_65.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_66.parquet",
+    "extension": ".parquet",
+    "size": "59.48 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_66.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_7.parquet",
+    "extension": ".parquet",
+    "size": "40.05 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_7.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_8.parquet",
+    "extension": ".parquet",
+    "size": "31.15 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_8.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "merged_part_9.parquet",
+    "extension": ".parquet",
+    "size": "52.24 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/extracted/parquet/merged_part_9.parquet",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "BigFlow-NIDS-CSV.zip",
+    "extension": ".zip",
+    "size": "2.43 GB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/raw/BigFlow-NIDS-CSV.zip",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "BigFlow-NIDS-V2-Merged-Parquet.zip",
+    "extension": ".zip",
+    "size": "2.43 GB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/raw/BigFlow-NIDS-V2-Merged-Parquet.zip",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "BigFlow-NIDS.zip",
+    "extension": ".zip",
+    "size": "4.86 GB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/data/raw/BigFlow-NIDS.zip",
+    "category": "Dataset & Archives",
+    "run": "Reference"
+  },
+  {
+    "name": "1 - Master Architecture - The enti",
+    "extension": ".md",
+    "size": "8.12 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/1 - Master Architecture - The entire project at a glance.md",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "1 - Master Architecture - The enti",
+    "extension": ".png",
+    "size": "1.41 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/1 - Master Architecture - The entire project at a glance.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "1 - Master Architecture - The enti",
+    "extension": ".png",
+    "size": "1.67 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/1 - Master Architecture - The entire project at a glance_dark.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "1 - Master Architecture - The enti",
+    "extension": ".png",
+    "size": "1.28 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/1 - Master Architecture - The entire project at a glance_light.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "2 - The Actual Workload architectu",
+    "extension": ".md",
+    "size": "3.74 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/2 - The Actual Workload architecture - what happens to the data.md",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "2 - The Actual Workload architectu",
+    "extension": ".png",
+    "size": "667.22 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/2 - The Actual Workload architecture - what happens to the data.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "2 - The Actual Workload architectu",
+    "extension": ".png",
+    "size": "3.64 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/2 - The Actual Workload architecture - what happens to the data_dark.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "2 - The Actual Workload architectu",
+    "extension": ".png",
+    "size": "3.18 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/2 - The Actual Workload architecture - what happens to the data_light.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "3 - Optimization architecture - th",
+    "extension": ".md",
+    "size": "3.49 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/3 - Optimization architecture - the three HPC experiment families.md",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "3 - Optimization architecture - th",
+    "extension": ".png",
+    "size": "621.16 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/3 - Optimization architecture - the three HPC experiment families.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "3 - Optimization architecture - th",
+    "extension": ".png",
+    "size": "3.11 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/3 - Optimization architecture - the three HPC experiment families_light.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "4 - Correctness and performance ev",
+    "extension": ".md",
+    "size": "1.60 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/4 - Correctness and performance evidence architecture.md",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "4 - Correctness and performance ev",
+    "extension": ".png",
+    "size": "365.75 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/4 - Correctness and performance evidence architecture.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "4 - Correctness and performance ev",
+    "extension": ".png",
+    "size": "1.30 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/4 - Correctness and performance evidence architecture_dark.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "4 - Correctness and performance ev",
+    "extension": ".png",
+    "size": "1.45 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/4 - Correctness and performance evidence architecture_light.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "5 - Experimental infrastructure an",
+    "extension": ".md",
+    "size": "2.32 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/5 - Experimental infrastructure and output architecture.md",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "5 - Experimental infrastructure an",
+    "extension": ".png",
+    "size": "586.88 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/5 - Experimental infrastructure and output architecture.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "5 - Experimental infrastructure an",
+    "extension": ".png",
+    "size": "809.37 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/5 - Experimental infrastructure and output architecture_dark.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "5 - Experimental infrastructure an",
+    "extension": ".png",
+    "size": "866.49 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/diagram/5 - Experimental infrastructure and output architecture_light.png",
+    "category": "Architecture & Diagrams",
+    "run": "Reference"
+  },
+  {
+    "name": "course_requirements.md",
+    "extension": ".md",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/docs/course_requirements.md",
+    "category": "Documentation",
+    "run": "Reference"
+  },
+  {
+    "name": "dataset_schema.md",
+    "extension": ".md",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/docs/dataset_schema.md",
+    "category": "Documentation",
+    "run": "Reference"
+  },
+  {
+    "name": "dataset_sources_and_citation.md",
+    "extension": ".md",
+    "size": "1.01 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/docs/dataset_sources_and_citation.md",
+    "category": "Documentation",
+    "run": "Reference"
+  },
+  {
+    "name": "decisions_and_assumptions.md",
+    "extension": ".md",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/docs/decisions_and_assumptions.md",
+    "category": "Documentation",
+    "run": "Reference"
+  },
+  {
+    "name": "experiment_design.md",
+    "extension": ".md",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/docs/experiment_design.md",
+    "category": "Documentation",
+    "run": "Reference"
+  },
+  {
+    "name": "environment_setup_20261028_061245.",
+    "extension": ".log",
+    "size": "5.92 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/logs/environment_setup/environment_setup_20261028_061245.log",
+    "category": "Logs & Diagnostics",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "environment_setup_20261028_075446.",
+    "extension": ".log",
+    "size": "5.92 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/logs/environment_setup/environment_setup_20261028_075446.log",
+    "category": "Logs & Diagnostics",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "00_environment_setup.ipynb",
+    "extension": ".ipynb",
+    "size": "37.79 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/00_environment_setup.ipynb",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "01_dataset_validation.ipynb",
+    "extension": ".ipynb",
+    "size": "1.00 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/01_dataset_validation.ipynb",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "02_baseline.ipynb",
+    "extension": ".ipynb",
+    "size": "207.87 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/02_baseline.ipynb",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "03_profiling.ipynb",
+    "extension": ".ipynb",
+    "size": "230.06 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/03_profiling.ipynb",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "04_vectorisation.ipynb",
+    "extension": ".ipynb",
+    "size": "272.23 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/04_vectorisation.ipynb",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "05_parallel_processing.ipynb",
+    "extension": ".ipynb",
+    "size": "691.09 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/05_parallel_processing.ipynb",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "06_io_benchmarks.ipynb",
+    "extension": ".ipynb",
+    "size": "400.51 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/06_io_benchmarks.ipynb",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "07_final_analysis.ipynb",
+    "extension": ".ipynb",
+    "size": "335.56 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/07_final_analysis.ipynb",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "COURSE_ALIGNMENT_AUDIT_AND_EXECUTI",
+    "extension": ".md",
+    "size": "3.67 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/COURSE_ALIGNMENT_AUDIT_AND_EXECUTION_PLAN.md",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "temp.ipynb",
+    "extension": ".ipynb",
+    "size": "3.17 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/notebooks/temp.ipynb",
+    "category": "Jupyter Notebooks",
+    "run": "Reference"
+  },
+  {
+    "name": "PROJECT_CHECKLIST.md",
+    "extension": ".md",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/PROJECT_CHECKLIST.md",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "PROJECT_PLAN.md",
+    "extension": ".md",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/PROJECT_PLAN.md",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "README.md",
+    "extension": ".md",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/README.md",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "requirements.txt",
+    "extension": ".txt",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/requirements.txt",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "BigFlow-NIDS_ End-to-End HPC Pipel",
+    "extension": ".mp4",
+    "size": "191.24 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/resources/BigFlow-NIDS_ End-to-End HPC Pipeline Optimization.mp4",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "Engineering the BigFlow-NIDS Data",
+    "extension": ".mp4",
+    "size": "222.59 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/resources/Engineering the BigFlow-NIDS Data Pipeline.mp4",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "The Performance Analysis Loop_ Arc",
+    "extension": ".mp4",
+    "size": "263.57 MB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/resources/The Performance Analysis Loop_ Architecting High-Performance Analytics.mp4",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "baseline_runtime_environment.json",
+    "extension": ".json",
+    "size": "449.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/baseline_runtime_environment.json",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "build_openmp.log",
+    "extension": ".log",
+    "size": "248.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/build_openmp.log",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "build_serial.log",
+    "extension": ".log",
+    "size": "239.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/build_serial.log",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "build_smoke_test_checks_20261028_0",
+    "extension": ".json",
+    "size": "237.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/build_smoke_test_checks_20261028_075446.json",
+    "category": "Environment & Toolchains",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "environment_openmp_smoke",
+    "extension": "",
+    "size": "16.26 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_smoke",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "environment_openmp_smoke.c",
+    "extension": ".c",
+    "size": "718.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_smoke.c",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "environment_openmp_source_serial_f",
+    "extension": "",
+    "size": "15.75 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/environment_openmp_source_serial_fallback",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "environment_serial_smoke",
+    "extension": "",
+    "size": "15.75 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/environment_serial_smoke",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "environment_serial_smoke.c",
+    "extension": ".c",
+    "size": "380.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/environment_serial_smoke.c",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "libsummary_openmp.so",
+    "extension": ".so",
+    "size": "15.92 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/libsummary_openmp.so",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "libsummary_serial.so",
+    "extension": ".so",
+    "size": "14.84 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/libsummary_serial.so",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "openmp_probe",
+    "extension": "",
+    "size": "15.88 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/openmp_probe",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "openmp_probe.c",
+    "extension": ".c",
+    "size": "249.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/openmp_probe.c",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "toolchain_build_evidence_20261028_",
+    "extension": ".json",
+    "size": "3.92 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/c_build/toolchain_build_evidence_20261028_075446.json",
+    "category": "Environment & Toolchains",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "environment_snapshot_20261028_0754",
+    "extension": ".json",
+    "size": "1.61 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/environment_snapshot_20261028_075446.json",
+    "category": "Environment & Toolchains",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_benchmark_environment_20261028_",
+    "extension": ".json",
+    "size": "1.02 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/io_benchmark_environment_20261028_092958.json",
+    "category": "Environment & Toolchains",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parallel_runtime_environment.json",
+    "extension": ".json",
+    "size": "847.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/parallel_runtime_environment.json",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "profiling_runtime_environment.json",
+    "extension": ".json",
+    "size": "855.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/profiling_runtime_environment.json",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "reproducibility_contract_20261028_",
+    "extension": ".json",
+    "size": "1.27 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/reproducibility_contract_20261028_075446.json",
+    "category": "Environment & Toolchains",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "resource_quota_evidence_20261028_0",
+    "extension": ".json",
+    "size": "369.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/environment/resource_quota_evidence_20261028_075549.json",
+    "category": "Environment & Toolchains",
+    "run": "Reference"
+  },
+  {
+    "name": "baseline_runtime_csv_vs_parquet_20",
+    "extension": ".png",
+    "size": "33.47 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/baseline_runtime_csv_vs_parquet_20261028T081359Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "baseline_throughput_csv_vs_parquet",
+    "extension": ".png",
+    "size": "40.48 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/baseline_throughput_csv_vs_parquet_20261028T081359Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_baseline_wall_time_20261028T",
+    "extension": ".png",
+    "size": "32.65 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/final_baseline_wall_time_20261028T130007Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_io_scan_wall_time_20261028T1",
+    "extension": ".png",
+    "size": "58.87 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/final_io_scan_wall_time_20261028T130007Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_openmp_kernel_scaling_202610",
+    "extension": ".png",
+    "size": "62.13 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/final_openmp_kernel_scaling_20261028T130007Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_vectorisation_speedup_202610",
+    "extension": ".png",
+    "size": "51.03 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/final_vectorisation_speedup_20261028T130007Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_scan_file_size_throughput_proxy",
+    "extension": ".png",
+    "size": "71.75 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/io_scan_file_size_throughput_proxy_20261028_092958.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_scan_rows_per_second_20261028_0",
+    "extension": ".png",
+    "size": "60.28 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/io_scan_rows_per_second_20261028_092958.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_scan_rss_delta_20261028_092958.",
+    "extension": ".png",
+    "size": "68.28 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/io_scan_rss_delta_20261028_092958.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_scan_wall_time_20261028_092958.",
+    "extension": ".png",
+    "size": "64.10 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/io_scan_wall_time_20261028_092958.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parallel_efficiency_20261028T08003",
+    "extension": ".png",
+    "size": "76.77 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/parallel_efficiency_20261028T080037Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parallel_speedup_20261028T080037Z.",
+    "extension": ".png",
+    "size": "127.99 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/parallel_speedup_20261028T080037Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "profiling_peak_rss_20261028T075827",
+    "extension": ".png",
+    "size": "51.05 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/profiling_peak_rss_20261028T075827Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "profiling_stage_timings_20261028T0",
+    "extension": ".png",
+    "size": "88.10 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/profiling_stage_timings_20261028T075827Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "vectorisation_memory_20261028T0845",
+    "extension": ".png",
+    "size": "42.73 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/vectorisation_memory_20261028T084509Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "vectorisation_speedup_20261028T084",
+    "extension": ".png",
+    "size": "53.88 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/plots/vectorisation_speedup_20261028T084509Z.png",
+    "category": "Plots & Figures",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "bottleneck_evidence_summary_202610",
+    "extension": ".json",
+    "size": "548.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/profiling/bottleneck_evidence_summary_20261028T075827Z.json",
+    "category": "Profiling Diagnostics",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "cprofile_csv_diagnostic_20261028T0",
+    "extension": ".txt",
+    "size": "4.83 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/profiling/cprofile_csv_diagnostic_20261028T075827Z.txt",
+    "category": "Profiling Diagnostics",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "cprofile_parquet_diagnostic_202610",
+    "extension": ".txt",
+    "size": "4.88 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/profiling/cprofile_parquet_diagnostic_20261028T075827Z.txt",
+    "category": "Profiling Diagnostics",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "cpu_kernel_probe_20261028T075827Z.",
+    "extension": ".json",
+    "size": "489.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/profiling/cpu_kernel_probe_20261028T075827Z.json",
+    "category": "Profiling Diagnostics",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "profiling_decision_record_20261028",
+    "extension": ".json",
+    "size": "1.34 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/profiling/profiling_decision_record_20261028T075827Z.json",
+    "category": "Profiling Diagnostics",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "profiling_manifest_20261028T075827",
+    "extension": ".json",
+    "size": "4.91 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/profiling/profiling_manifest_20261028T075827Z.json",
+    "category": "Profiling Diagnostics",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "raw_io_scan_details_20261028T07582",
+    "extension": ".csv",
+    "size": "10.47 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/profiling/raw_io_scan_details_20261028T075827Z.csv",
+    "category": "Profiling Diagnostics",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "vectorisation_artifact_manifest_20",
+    "extension": ".json",
+    "size": "728.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/profiling/vectorisation_artifact_manifest_20261028T084509Z.json",
+    "category": "Profiling Diagnostics",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "baseline_full_dataset_20261028T081",
+    "extension": ".json",
+    "size": "3.43 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/raw_benchmarks/baseline_full_dataset_20261028T081359Z.json",
+    "category": "Raw Benchmarks",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_benchmark_comparisons_20261028_",
+    "extension": ".json",
+    "size": "648.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/raw_benchmarks/io_benchmark_comparisons_20261028_092958.json",
+    "category": "Raw Benchmarks",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_benchmark_full_dataset_20261028",
+    "extension": ".json",
+    "size": "2.83 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/raw_benchmarks/io_benchmark_full_dataset_20261028_092958.json",
+    "category": "Raw Benchmarks",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_benchmark_partial_20261028_0929",
+    "extension": ".json",
+    "size": "2.83 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/raw_benchmarks/io_benchmark_partial_20261028_092958.json",
+    "category": "Raw Benchmarks",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parallel_full_data_20261028T080037",
+    "extension": ".json",
+    "size": "11.99 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/raw_benchmarks/parallel_full_data_20261028T080037Z.json",
+    "category": "Raw Benchmarks",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "vectorisation_full_data_20261028T0",
+    "extension": ".json",
+    "size": "7.74 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/raw_benchmarks/vectorisation_full_data_20261028T084509Z.json",
+    "category": "Raw Benchmarks",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "baseline_category_counts_20261028T",
+    "extension": ".csv",
+    "size": "17.42 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/baseline_category_counts_20261028T081359Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "baseline_csv_vs_parquet_20261028T0",
+    "extension": ".csv",
+    "size": "424.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/baseline_csv_vs_parquet_20261028T081359Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "baseline_numeric_summaries_2026102",
+    "extension": ".csv",
+    "size": "9.66 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/baseline_numeric_summaries_20261028T081359Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "baseline_repeat_observations_20261",
+    "extension": ".csv",
+    "size": "971.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/baseline_repeat_observations_20261028T081359Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "baseline_repeat_summary_20261028T0",
+    "extension": ".csv",
+    "size": "280.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/baseline_repeat_summary_20261028T081359Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_amdahl_scaling_analysis_2026",
+    "extension": ".csv",
+    "size": "1.46 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/final_amdahl_scaling_analysis_20261028T130007Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_correctness_and_coverage_gat",
+    "extension": ".csv",
+    "size": "381.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/final_correctness_and_coverage_gate_20261028T130007Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_repeatability_inventory_2026",
+    "extension": ".csv",
+    "size": "734.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/final_repeatability_inventory_20261028T130007Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_benchmark_table_20261028_092958",
+    "extension": ".csv",
+    "size": "1.32 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/io_benchmark_table_20261028_092958.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_repeat_observations_20261028_09",
+    "extension": ".csv",
+    "size": "3.49 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/io_repeat_observations_20261028_092958.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "io_repeat_summary_20261028_092958.",
+    "extension": ".csv",
+    "size": "825.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/io_repeat_summary_20261028_092958.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parallel_correctness_20261028T0800",
+    "extension": ".csv",
+    "size": "815.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/parallel_correctness_20261028T080037Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parallel_repeat_observations_20261",
+    "extension": ".csv",
+    "size": "10.76 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/parallel_repeat_observations_20261028T080037Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parallel_repeat_summary_20261028T0",
+    "extension": ".csv",
+    "size": "1.81 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/parallel_repeat_summary_20261028T080037Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parallel_thread_scaling_20261028T0",
+    "extension": ".csv",
+    "size": "3.86 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/parallel_thread_scaling_20261028T080037Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parquet_partition_io_20261028_0929",
+    "extension": ".csv",
+    "size": "22.28 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/parquet_partition_io_20261028_092958.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "profiling_resource_measurements_20",
+    "extension": ".csv",
+    "size": "615.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/profiling_resource_measurements_20261028T075827Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "profiling_stage_timings_20261028T0",
+    "extension": ".csv",
+    "size": "1.26 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/profiling_stage_timings_20261028T075827Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "vectorisation_conversion_overhead_",
+    "extension": ".csv",
+    "size": "460.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/vectorisation_conversion_overhead_20261028T084509Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "vectorisation_correctness_20261028",
+    "extension": ".csv",
+    "size": "132.86 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/vectorisation_correctness_20261028T084509Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "vectorisation_implementation_compa",
+    "extension": ".csv",
+    "size": "1.47 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/vectorisation_implementation_comparison_20261028T084509Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "vectorisation_numeric_summaries_20",
+    "extension": ".csv",
+    "size": "31.42 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/vectorisation_numeric_summaries_20261028T084509Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "vectorisation_repeat_observations_",
+    "extension": ".csv",
+    "size": "895.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/results/tables/vectorisation_repeat_observations_20261028T084509Z.csv",
+    "category": "Benchmark Tables",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "parallel_kernel.c",
+    "extension": ".c",
+    "size": "2.17 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/src/parallel_kernel.c",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "final_amdahl_20261028T063348Z.csv",
+    "extension": ".csv",
+    "size": "1.46 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_amdahl_20261028T063348Z.csv",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_amdahl_20261028T130007Z.csv",
+    "extension": ".csv",
+    "size": "1.46 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_amdahl_20261028T130007Z.csv",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_baseline_20261028T063348Z.cs",
+    "extension": ".csv",
+    "size": "510.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_baseline_20261028T063348Z.csv",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_baseline_20261028T130007Z.cs",
+    "extension": ".csv",
+    "size": "508.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_baseline_20261028T130007Z.csv",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_coverage_gate_20261028T06334",
+    "extension": ".csv",
+    "size": "357.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_coverage_gate_20261028T063348Z.csv",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_coverage_gate_20261028T13000",
+    "extension": ".csv",
+    "size": "381.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_coverage_gate_20261028T130007Z.csv",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_io_20261028T063348Z.csv",
+    "extension": ".csv",
+    "size": "1.35 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_io_20261028T063348Z.csv",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_io_20261028T130007Z.csv",
+    "extension": ".csv",
+    "size": "1.35 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_io_20261028T130007Z.csv",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_parallel_20261028T063348Z.cs",
+    "extension": ".csv",
+    "size": "4.08 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_parallel_20261028T063348Z.csv",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_parallel_20261028T130007Z.cs",
+    "extension": ".csv",
+    "size": "3.90 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_parallel_20261028T130007Z.csv",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_profiling_summary_20261028T0",
+    "extension": ".csv",
+    "size": "1.76 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_profiling_summary_20261028T063348Z.csv",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_profiling_summary_20261028T1",
+    "extension": ".csv",
+    "size": "1.76 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_profiling_summary_20261028T130007Z.csv",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_vectorisation_20261028T06334",
+    "extension": ".csv",
+    "size": "1.62 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_vectorisation_20261028T063348Z.csv",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_vectorisation_20261028T13000",
+    "extension": ".csv",
+    "size": "1.62 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/benchmark_tables/final_vectorisation_20261028T130007Z.csv",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_baseline_wall_time_20261028T",
+    "extension": ".png",
+    "size": "28.73 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/performance_plots/final_baseline_wall_time_20261028T063348Z.png",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_baseline_wall_time_20261028T",
+    "extension": ".png",
+    "size": "32.65 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/performance_plots/final_baseline_wall_time_20261028T130007Z.png",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_io_scan_wall_time_20261028T0",
+    "extension": ".png",
+    "size": "60.63 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/performance_plots/final_io_scan_wall_time_20261028T063348Z.png",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_io_scan_wall_time_20261028T1",
+    "extension": ".png",
+    "size": "58.87 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/performance_plots/final_io_scan_wall_time_20261028T130007Z.png",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_openmp_kernel_scaling_202610",
+    "extension": ".png",
+    "size": "61.22 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/performance_plots/final_openmp_kernel_scaling_20261028T063348Z.png",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_openmp_kernel_scaling_202610",
+    "extension": ".png",
+    "size": "62.13 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/performance_plots/final_openmp_kernel_scaling_20261028T130007Z.png",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_vectorisation_speedup_202610",
+    "extension": ".png",
+    "size": "51.38 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/performance_plots/final_vectorisation_speedup_20261028T063348Z.png",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_vectorisation_speedup_202610",
+    "extension": ".png",
+    "size": "51.03 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/performance_plots/final_vectorisation_speedup_20261028T130007Z.png",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_evidence_manifest_20261028T0",
+    "extension": ".json",
+    "size": "6.71 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/report_evidence/final_evidence_manifest_20261028T063348Z.json",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_evidence_manifest_20261028T1",
+    "extension": ".json",
+    "size": "6.73 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/report_evidence/final_evidence_manifest_20261028T130007Z.json",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "final_results_analysis_20261028T06",
+    "extension": ".md",
+    "size": "14.72 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/report_evidence/final_results_analysis_20261028T063348Z.md",
+    "category": "Submission",
+    "run": "20261028T063348Z"
+  },
+  {
+    "name": "final_results_analysis_20261028T13",
+    "extension": ".md",
+    "size": "18.83 KB",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/report_evidence/final_results_analysis_20261028T130007Z.md",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "performance_claim_guard_20261028T1",
+    "extension": ".json",
+    "size": "831.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/submission/report_evidence/performance_claim_guard_20261028T130007Z.json",
+    "category": "Submission",
+    "run": "20261028T130007Z"
+  },
+  {
+    "name": "test_correctness.py",
+    "extension": ".py",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/tests/test_correctness.py",
+    "category": "General",
+    "run": "Reference"
+  },
+  {
+    "name": "test_data_validation.py",
+    "extension": ".py",
+    "size": "0.00 B",
+    "path": "/content/drive/MyDrive/v1_BigFlow_NIDS_HPC/tests/test_data_validation.py",
+    "category": "General",
+    "run": "Reference"
+  }
+]

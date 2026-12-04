@@ -1,0 +1,883 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    background-color: #020617; /* slate-950 */
+    color: #f8fafc; /* slate-50 */
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono, .tabular-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom crisp dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* =========================================================================
+   LIGHT THEME: MULTI-TONAL ENTERPRISE PALETTE & CONTRAST ACCESSIBILITY
+   (Active when html.light is toggled)
+   ========================================================================= */
+html.light body {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+html.light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+html.light ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}
+
+html.light ::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Header wrapper MUST be completely transparent and borderless so only the floating pill is visible */
+header,
+html.light header {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Navigation Pill Track */
+html.light .hidden.lg\:flex.rounded-full {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+}
+
+html.light .hidden.lg\:flex button:not(.bg-indigo-600) {
+  color: #475569 !important;
+}
+
+html.light .hidden.lg\:flex button:not(.bg-indigo-600) span.text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+html.light .hidden.lg\:flex button:not(.bg-indigo-600):hover {
+  background-color: #ffffff !important;
+  color: #1e1b4b !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* CRITICAL CONTRAST FIX: Colored buttons & active tabs MUST keep crisp white text */
+html.light .bg-indigo-600,
+html.light .bg-indigo-600 *,
+html.light .bg-indigo-500,
+html.light .bg-indigo-500 *,
+html.light .bg-indigo-700,
+html.light .bg-indigo-700 *,
+html.light .bg-emerald-600,
+html.light .bg-emerald-600 *,
+html.light .bg-emerald-500,
+html.light .bg-emerald-500 *,
+html.light .bg-purple-600,
+html.light .bg-purple-600 *,
+html.light .bg-blue-600,
+html.light .bg-blue-600 *,
+html.light button.bg-indigo-600,
+html.light button.bg-indigo-600 *,
+html.light a.bg-indigo-600,
+html.light .text-white-force {
+  color: #ffffff !important;
+}
+
+html.light .bg-indigo-600 .text-indigo-200,
+html.light .bg-indigo-600 .text-indigo-300 {
+  color: #e0e7ff !important;
+}
+
+/* General Card Surfaces */
+html.light .bg-slate-950 {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-slate-950\/98,
+html.light .bg-slate-950\/95,
+html.light .bg-slate-950\/92,
+html.light .bg-slate-950\/90,
+html.light .bg-slate-950\/80,
+html.light .bg-slate-950\/70,
+html.light .bg-slate-950\/60,
+html.light .bg-slate-950\/40 {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-slate-900 {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-slate-900\/98,
+html.light .bg-slate-900\/95,
+html.light .bg-slate-900\/90,
+html.light .bg-slate-900\/80,
+html.light .bg-slate-900\/70,
+html.light .bg-slate-900\/60,
+html.light .bg-slate-900\/50,
+html.light .bg-slate-900\/40 {
+  background-color: #f8fafc !important;
+}
+
+html.light .bg-slate-800 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .bg-slate-800\/90,
+html.light .bg-slate-800\/80,
+html.light .bg-slate-800\/70,
+html.light .bg-slate-800\/60,
+html.light .bg-slate-800\/50,
+html.light .bg-slate-800\/40,
+html.light .bg-slate-800\/30 {
+  background-color: #f1f5f9 !important;
+}
+
+/* Hover background states */
+html.light .hover\:bg-slate-800:hover {
+  background-color: #e2e8f0 !important;
+}
+
+html.light .hover\:bg-slate-900:hover {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .hover\:bg-slate-700:hover {
+  background-color: #cbd5e1 !important;
+}
+
+/* Gradient Hero & Executive Banners in Light Mode */
+html.light .from-slate-900 {
+  --tw-gradient-from: #f8faff var(--tw-gradient-from-position) !important;
+}
+html.light .via-slate-900 {
+  --tw-gradient-via: #eef2ff var(--tw-gradient-via-position) !important;
+}
+html.light .to-indigo-950\/50,
+html.light .to-indigo-950\/40 {
+  --tw-gradient-to: #faf5ff var(--tw-gradient-to-position) !important;
+}
+
+/* CTA Results Banner in Light Mode */
+html.light .cta-results-banner {
+  background: linear-gradient(135deg, #eef2ff 0%, #f0fdf4 100%) !important;
+  border-color: #c7d2fe !important;
+  box-shadow: 0 4px 12px -2px rgba(99, 102, 241, 0.1) !important;
+}
+
+html.light .cta-results-banner .cta-title {
+  color: #1e1b4b !important;
+}
+
+html.light .cta-results-banner .cta-sub {
+  color: #475569 !important;
+}
+
+/* Methodology Cards in Light Mode */
+html.light .methodology-card {
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+}
+
+html.light .methodology-card:hover {
+  background-color: #ffffff !important;
+  border-color: #818cf8 !important;
+  box-shadow: 0 4px 12px -2px rgba(99, 102, 241, 0.12) !important;
+}
+
+html.light .methodology-title {
+  color: #0f172a !important;
+}
+
+/* Borders in Light Mode */
+html.light .border-slate-900,
+html.light .border-slate-800,
+html.light .border-slate-800\/90,
+html.light .border-slate-800\/80,
+html.light .border-slate-800\/70,
+html.light .border-slate-800\/60,
+html.light .border-slate-800\/40 {
+  border-color: #e2e8f0 !important;
+}
+
+html.light .border-slate-700,
+html.light .border-slate-700\/80,
+html.light .border-slate-700\/60 {
+  border-color: #cbd5e1 !important;
+}
+
+html.light .hover\:border-slate-700:hover {
+  border-color: #94a3b8 !important;
+}
+
+/* Standard Typography Contrast */
+html.light .text-white {
+  color: #0f172a !important;
+}
+
+html.light .text-slate-100 {
+  color: #1e293b !important;
+}
+
+html.light .text-slate-200 {
+  color: #334155 !important;
+}
+
+html.light .text-slate-300 {
+  color: #475569 !important;
+}
+
+html.light .text-slate-400 {
+  color: #64748b !important;
+}
+
+html.light .text-slate-500 {
+  color: #64748b !important;
+}
+
+html.light .text-slate-600 {
+  color: #94a3b8 !important;
+}
+
+/* =========================================================================
+   RICH SEMANTIC PASTEL CARD TINTS FOR LIGHT MODE
+   ========================================================================= */
+
+/* 1. Emerald / Success Tints (Parquet Wins, Verified Gates, Checksum PASS) */
+html.light .bg-emerald-950\/20,
+html.light .bg-emerald-950\/30,
+html.light .bg-emerald-950\/40,
+html.light .bg-emerald-950\/50,
+html.light .bg-emerald-950\/60,
+html.light .bg-emerald-950\/70,
+html.light .bg-emerald-950\/80,
+html.light .bg-emerald-950 {
+  background-color: #ecfdf5 !important;
+}
+html.light .border-emerald-500\/40,
+html.light .border-emerald-600\/60,
+html.light .border-emerald-800\/40,
+html.light .border-emerald-800\/50,
+html.light .border-emerald-800\/60,
+html.light .border-emerald-800,
+html.light .border-emerald-900\/40,
+html.light .border-emerald-900\/50 {
+  border-color: #a7f3d0 !important;
+}
+html.light .text-emerald-400,
+html.light .text-emerald-300 {
+  color: #047857 !important;
+}
+html.light .text-emerald-200 {
+  color: #065f46 !important;
+}
+
+/* 2. Indigo / Info Tints (SIMD, OpenMP, Research Question, Milestones) */
+html.light .bg-indigo-950\/20,
+html.light .bg-indigo-950\/30,
+html.light .bg-indigo-950\/40,
+html.light .bg-indigo-950\/50,
+html.light .bg-indigo-950\/60,
+html.light .bg-indigo-950\/70,
+html.light .bg-indigo-950\/80,
+html.light .bg-indigo-950 {
+  background-color: #eef2ff !important;
+}
+html.light .border-indigo-500\/40,
+html.light .border-indigo-700,
+html.light .border-indigo-800\/40,
+html.light .border-indigo-800\/50,
+html.light .border-indigo-800\/60,
+html.light .border-indigo-800,
+html.light .border-indigo-900\/40,
+html.light .border-indigo-900\/50,
+html.light .border-indigo-900\/60 {
+  border-color: #c7d2fe !important;
+}
+html.light .text-indigo-400 {
+  color: #4338ca !important;
+}
+html.light .text-indigo-300 {
+  color: #3730a3 !important;
+}
+html.light .text-indigo-200 {
+  color: #1e1b4b !important;
+}
+
+/* 3. Amber / Warning Tints (Ingestion Wall, Bottlenecks, Delimiters) */
+html.light .bg-amber-950\/20,
+html.light .bg-amber-950\/30,
+html.light .bg-amber-950\/40,
+html.light .bg-amber-950\/50,
+html.light .bg-amber-950\/60,
+html.light .bg-amber-950\/70,
+html.light .bg-amber-950\/80,
+html.light .bg-amber-950 {
+  background-color: #fffbeb !important;
+}
+html.light .border-amber-500\/40,
+html.light .border-amber-800\/40,
+html.light .border-amber-800\/50,
+html.light .border-amber-800\/60,
+html.light .border-amber-800,
+html.light .border-amber-900\/40,
+html.light .border-amber-900\/50 {
+  border-color: #fde68a !important;
+}
+html.light .text-amber-400,
+html.light .text-amber-300 {
+  color: #b45309 !important;
+}
+html.light .text-amber-200 {
+  color: #92400e !important;
+}
+
+/* 4. Rose / Danger Tints (Critical Bottlenecks, Ingestion Wall 91.4%) */
+html.light .bg-rose-950\/20,
+html.light .bg-rose-950\/30,
+html.light .bg-rose-950\/40,
+html.light .bg-rose-950\/50,
+html.light .bg-rose-950 {
+  background-color: #fff1f2 !important;
+}
+html.light .border-rose-900\/40,
+html.light .border-rose-900\/50,
+html.light .border-rose-800 {
+  border-color: #fecdd3 !important;
+}
+html.light .text-rose-400,
+html.light .text-rose-300 {
+  color: #be123c !important;
+}
+
+/* 5. Sky / Cyan Tints (Ingestion Stage, Peak Throughput 22.58M rows/s) */
+html.light .bg-sky-950\/20,
+html.light .bg-sky-950\/30,
+html.light .bg-sky-950\/40,
+html.light .bg-sky-950\/50,
+html.light .bg-sky-950\/60,
+html.light .bg-sky-950 {
+  background-color: #f0f9ff !important;
+}
+html.light .border-sky-500\/40,
+html.light .border-sky-800\/40,
+html.light .border-sky-800\/60,
+html.light .border-sky-800,
+html.light .border-sky-900\/50 {
+  border-color: #bae6fd !important;
+}
+html.light .text-sky-400,
+html.light .text-sky-300 {
+  color: #0369a1 !important;
+}
+html.light .text-sky-200 {
+  color: #075985 !important;
+}
+
+/* 6. Purple / Lavender Tints (Benchmarking Stage, Scaling Matrix) */
+html.light .bg-purple-950\/20,
+html.light .bg-purple-950\/30,
+html.light .bg-purple-950\/40,
+html.light .bg-purple-950\/50,
+html.light .bg-purple-950\/60,
+html.light .bg-purple-950 {
+  background-color: #faf5ff !important;
+}
+html.light .border-purple-500\/40,
+html.light .border-purple-800\/40,
+html.light .border-purple-800\/60,
+html.light .border-purple-800,
+html.light .border-purple-900\/50 {
+  border-color: #e9d5ff !important;
+}
+html.light .text-purple-400,
+html.light .text-purple-300 {
+  color: #6b21a8 !important;
+}
+
+/* 7. Teal / Mint Tints */
+html.light .bg-teal-950\/20,
+html.light .bg-teal-950\/30,
+html.light .bg-teal-950\/40,
+html.light .bg-teal-950\/50,
+html.light .bg-teal-950 {
+  background-color: #f0fdfa !important;
+}
+html.light .border-teal-900\/50 {
+  border-color: #99f6e4 !important;
+}
+html.light .text-teal-400 {
+  color: #0f766e !important;
+}
+
+/* =========================================================================
+   PROJECT FLOWCHART STAGES IN LIGHT MODE
+   ========================================================================= */
+html.light .flowchart-stage-ingestion {
+  background-color: #f0f9ff !important;
+  border-color: #7dd3fc !important;
+}
+html.light .flowchart-stage-ingestion .flowchart-badge {
+  background-color: #e0f2fe !important;
+  border-color: #bae6fd !important;
+  color: #0369a1 !important;
+}
+
+html.light .flowchart-stage-validation {
+  background-color: #ecfdf5 !important;
+  border-color: #6ee7b7 !important;
+}
+html.light .flowchart-stage-validation .flowchart-badge {
+  background-color: #d1fae5 !important;
+  border-color: #a7f3d0 !important;
+  color: #047857 !important;
+}
+
+html.light .flowchart-stage-baseline {
+  background-color: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+}
+html.light .flowchart-stage-baseline .flowchart-badge {
+  background-color: #f1f5f9 !important;
+  border-color: #e2e8f0 !important;
+  color: #334155 !important;
+}
+
+html.light .flowchart-stage-profiling {
+  background-color: #fffbeb !important;
+  border-color: #fcd34d !important;
+}
+html.light .flowchart-stage-profiling .flowchart-badge {
+  background-color: #fef3c7 !important;
+  border-color: #fde68a !important;
+  color: #b45309 !important;
+}
+
+html.light .flowchart-stage-optimisation {
+  background-color: #eef2ff !important;
+  border-color: #a5b4fc !important;
+}
+html.light .flowchart-stage-optimisation .flowchart-badge {
+  background-color: #e0e7ff !important;
+  border-color: #c7d2fe !important;
+  color: #4338ca !important;
+}
+
+html.light .flowchart-stage-benchmarking {
+  background-color: #faf5ff !important;
+  border-color: #d8b4fe !important;
+}
+html.light .flowchart-stage-benchmarking .flowchart-badge {
+  background-color: #f3e8ff !important;
+  border-color: #e9d5ff !important;
+  color: #7c3aed !important;
+}
+
+html.light .flowchart-stage-analysis {
+  background-color: #f0fdf4 !important;
+  border-color: #86efac !important;
+}
+html.light .flowchart-stage-analysis .flowchart-badge {
+  background-color: #dcfce7 !important;
+  border-color: #bbf7d0 !important;
+  color: #15803d !important;
+}
+
+html.light .flowchart-icon-box {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light .flowchart-stage-card .stage-name {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+}
+
+html.light .flowchart-stage-card .stage-sub {
+  color: #475569 !important;
+}
+
+html.light .stage-badge-divider {
+  border-color: rgba(148, 163, 184, 0.25) !important;
+}
+
+html.light .flowchart-selected-stage {
+  background-color: #ffffff !important;
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 2px #6366f1, 0 10px 15px -3px rgba(99, 102, 241, 0.15) !important;
+}
+
+html.light .flowchart-callout-panel {
+  background: linear-gradient(135deg, #f8faff 0%, #eef2ff 100%) !important;
+  border-color: #c7d2fe !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03) !important;
+}
+
+/* =========================================================================
+   NOTEBOOK SIDEBAR & EXPLORER IN LIGHT MODE
+   ========================================================================= */
+html.light .notebook-sidebar-item {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+html.light .notebook-sidebar-item:hover {
+  background-color: #f8fafc !important;
+  border-color: #cbd5e1 !important;
+}
+html.light .notebook-sidebar-item .nb-filename {
+  color: #4f46e5 !important;
+}
+html.light .notebook-sidebar-item .nb-title {
+  color: #1e293b !important;
+}
+
+html.light .notebook-sidebar-item-active {
+  background-color: #eef2ff !important;
+  border-color: #6366f1 !important;
+  box-shadow: 0 4px 12px -2px rgba(99, 102, 241, 0.18) !important;
+}
+html.light .notebook-sidebar-item-active .nb-filename {
+  color: #4338ca !important;
+  font-weight: 700 !important;
+}
+html.light .notebook-sidebar-item-active .nb-title {
+  color: #1e1b4b !important;
+  font-weight: 700 !important;
+}
+
+/* =========================================================================
+   NOTEBOOK CODE CELLS & OUTPUTS IN LIGHT MODE
+   ========================================================================= */
+html.light .notebook-code-cell {
+  background-color: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-left: 3px solid #6366f1 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+}
+
+html.light .notebook-code-cell .cell-header {
+  background-color: #f1f5f9 !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  color: #475569 !important;
+}
+
+html.light .notebook-code-pre {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+html.light .notebook-code-pre code span {
+  color: #0f172a;
+}
+
+html.light .notebook-code-pre .text-purple-400 {
+  color: #7c3aed !important;
+  font-weight: 600 !important;
+}
+
+html.light .notebook-code-pre .text-amber-400 {
+  color: #b45309 !important;
+}
+
+html.light .notebook-code-pre .text-sky-400 {
+  color: #0284c7 !important;
+}
+
+html.light .notebook-code-pre .text-emerald-300 {
+  color: #047857 !important;
+}
+
+html.light .notebook-code-pre .text-slate-200 {
+  color: #0f172a !important;
+}
+
+html.light .notebook-code-pre .text-slate-500 {
+  color: #64748b !important;
+}
+
+html.light .notebook-markdown-cell {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  color: #1e293b !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+}
+
+html.light .notebook-stream-pre {
+  background-color: #f1f5f9 !important;
+  color: #047857 !important;
+  border: 1px solid #cbd5e1 !important;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03) !important;
+}
+
+html.light .notebook-stream-pre * {
+  color: #047857 !important;
+}
+
+/* Inline code badges */
+html.light code:not(pre code) {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #4338ca !important;
+}
+
+/* =========================================================================
+   DATA TABLES IN LIGHT MODE
+   ========================================================================= */
+html.light .data-table-container {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+}
+
+html.light .data-table-header-row {
+  background: linear-gradient(180deg, #f1f5f9 0%, #e2e8f0 100%) !important;
+  border-bottom: 2px solid #cbd5e1 !important;
+}
+
+html.light .data-table-header-row th {
+  color: #1e293b !important;
+  font-weight: 700 !important;
+}
+
+html.light .data-table-row:nth-child(even) {
+  background-color: #f8fafc !important;
+}
+
+html.light .data-table-row:nth-child(odd) {
+  background-color: #ffffff !important;
+}
+
+html.light .data-table-row:hover {
+  background-color: #eef2ff !important;
+}
+
+html.light .data-table-row td {
+  color: #1e293b !important;
+  border-color: #e2e8f0 !important;
+}
+
+/* =========================================================================
+   PROJECTION SIMULATOR PILLS IN LIGHT MODE
+   ========================================================================= */
+html.light .projection-col-unselected {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #475569 !important;
+}
+
+html.light .projection-col-unselected:hover {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+html.light .projection-col-selected {
+  background-color: #ecfdf5 !important;
+  border-color: #10b981 !important;
+  color: #047857 !important;
+  font-weight: 600 !important;
+}
+
+/* =========================================================================
+   TOOLTIPS, MODALS & POPUPS IN LIGHT MODE
+   ========================================================================= */
+/* Ensure modal backdrop scrims remain dark translucent overlays in light mode */
+html.light .fixed.inset-0.bg-slate-950\/85,
+html.light .fixed.inset-0.bg-slate-950\/80,
+html.light div.fixed.inset-0[class*="bg-slate-950"] {
+  background-color: rgba(15, 23, 42, 0.55) !important;
+}
+
+/* Modal Dialog Windows */
+html.light .max-w-5xl.bg-slate-900,
+html.light .max-w-2xl.bg-slate-900 {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Tooltip popovers */
+html.light [style*="position: fixed"]:not([class*="fixed inset-0"]) {
+  background-color: #ffffff !important;
+  border-color: #818cf8 !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.08) !important;
+  color: #0f172a !important;
+}
+
+html.light [style*="position: fixed"] pre code {
+  background-color: #0b1120 !important;
+  color: #38bdf8 !important;
+}
+
+/* =========================================================================
+   SVG CHARTS IN LIGHT MODE
+   ========================================================================= */
+html.light svg line {
+  stroke: #e2e8f0 !important;
+}
+html.light svg text.fill-slate-400 {
+  fill: #64748b !important;
+}
+html.light svg text.fill-slate-300 {
+  fill: #334155 !important;
+}
+html.light svg text.fill-white {
+  fill: #0f172a !important;
+}
+html.light svg rect.fill-slate-900 {
+  fill: #f8fafc !important;
+}
+
+/* =========================================================================
+   KATEX FORMULA DISPLAY LEFT-ALIGNMENT & CONTRAST
+   ========================================================================= */
+.katex-container {
+  text-align: left !important;
+  display: block;
+  width: max-content;
+}
+
+.katex-container .katex-display {
+  text-align: left !important;
+  margin: 0.15em 0 !important;
+}
+
+.katex-container .katex-display > .katex {
+  text-align: left !important;
+  margin-left: 0 !important;
+}
+
+html.light .katex-container,
+html.light .katex-container .katex,
+html.light .katex-container .katex-html {
+  color: #047857 !important;
+}
+
+html.light .formula-container {
+  background-color: #f0fdf4 !important;
+  border-color: #bbf7d0 !important;
+}
+
+html.light .katex-container sup.text-indigo-300 {
+  color: #4338ca !important;
+}
+
+/* Floating Explorer & Scroll-To-Top Action Buttons in Light Mode */
+html.light .floating-explorer-btn:not(.active-explorer),
+html.light .floating-scroll-top-btn {
+  background-color: #ffffff !important;
+  color: #4f46e5 !important;
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+}
+
+html.light .floating-explorer-btn:not(.active-explorer):hover,
+html.light .floating-scroll-top-btn:hover {
+  background-color: #4f46e5 !important;
+  color: #ffffff !important;
+  border-color: #4338ca !important;
+  box-shadow: 0 12px 28px -4px rgba(79, 70, 229, 0.3) !important;
+}
+
+/* Floating Pill Navbar & Top Viewport Veil */
+.top-viewport-veil {
+  background: linear-gradient(
+    to bottom,
+    #020617 0%,
+    #020617 30%,
+    rgba(2, 6, 23, 0.92) 50%,
+    rgba(2, 6, 23, 0.45) 75%,
+    rgba(2, 6, 23, 0) 100%
+  );
+}
+
+html.light .top-viewport-veil {
+  background: linear-gradient(
+    to bottom,
+    #f8fafc 0%,
+    #f8fafc 30%,
+    rgba(248, 250, 252, 0.94) 50%,
+    rgba(248, 250, 252, 0.5) 75%,
+    rgba(248, 250, 252, 0) 100%
+  ) !important;
+}
+
+html.light .navbar-pill {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  border-color: rgba(203, 213, 225, 0.9) !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 4px 10px -2px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Mobile & Touch Responsive Enhancements */
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0.5;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideUp {
+  animation: slideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Light Mode Drawer & Mobile Stepper Styling */
+html.light .bg-slate-950\/90,
+html.light .bg-slate-950\/85,
+html.light .bg-slate-950\/80 {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+}
+
+html.light .border-slate-800\/90,
+html.light .border-slate-800\/80 {
+  border-color: #e2e8f0 !important;
+}
+
+
+

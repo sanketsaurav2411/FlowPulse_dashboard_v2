@@ -1,0 +1,5 @@
+{
+  "name": "FlowPulse — BigFlow-NIDS HPC Analytics Dashboard",
+  "description": "Interactive demonstration dashboard for large-scale network traffic analytics performance engineering on BigFlow-NIDS V2 (66.9M records).",
+  "requestFramePermissions": []
+}
