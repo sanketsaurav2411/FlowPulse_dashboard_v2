@@ -2,7 +2,7 @@
 
 **Interactive Visual Companion for BigFlow-NIDS v2 HPC Performance Engineering**
 
-`FlowPulse Dashboard` is the interactive frontend companion to [`sanketsaurav2411/FlowPulse_v2`](https://github.com/sanketsaurav2411/FlowPulse_v2). It syncs and renders the latest Google Colab notebook runs, benchmark outputs, and plots directly from Google Drive in real time (with a built-in cached snapshot fallback for instant offline demonstration—no dataset downloads or API keys required).
+`FlowPulse Dashboard` is the interactive frontend companion to [`sanketsaurav2411/FlowPulse_v2`](https://github.com/sanketsaurav2411/FlowPulse_v2). It syncs and renders the latest Google Colab notebook runs, benchmark outputs, and plots directly from Google Drive in real time (with a built-in cached snapshot fallback for instant offline demonstration).
 
 ---
 
