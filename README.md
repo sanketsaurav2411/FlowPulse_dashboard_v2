@@ -2,7 +2,7 @@
 
 **Interactive Visual Companion for BigFlow-NIDS v2 HPC Performance Engineering**
 
-`FlowPulse Dashboard` is the interactive frontend companion to [`sanketsaurav2411/FlowPulse_v2`](https://github.com/sanketsaurav2411/FlowPulse_v2). Built purely for demonstration, it presents verified 66.9M-flow benchmark results, Roofline and Amdahl analyses, C/OpenMP source comparisons, and pipeline artifacts without requiring dataset downloads or API keys.
+`FlowPulse Dashboard` is the interactive frontend companion to [`sanketsaurav2411/FlowPulse_v2`](https://github.com/sanketsaurav2411/FlowPulse_v2). It syncs and renders the latest Google Colab notebook runs, benchmark outputs, and plots directly from Google Drive in real time (with a built-in cached snapshot fallback for instant offline demonstration—no dataset downloads or API keys required).
 
 ---
 
@@ -18,6 +18,7 @@ Explore all 17 UI views in the [`screenshots/`](screenshots/) gallery.
 
 ## Key Modules
 
+- **Live Google Drive & Colab Sync:** Real-time incremental sync of the latest Colab notebook outputs, artifact manifests, and versioned run snapshots directly from Google Drive via the Drive API, with offline snapshot fallback.
 - **Overview & KPIs:** Headline speedup cards across storage (`6.34×`), vectorisation (`2.67×`), and projected I/O (`241.2×`).
 - **Dataset & Environment:** 67-partition Parquet schema audit (`66,935,021` flows × `55` columns) and STREAM Roofline baseline.
 - **Optimization Deep-Dives:** Interactive views for Baseline, Stage Profiling, Vectorisation (`NumPy` / `Numba` / `PyArrow`), C/OpenMP scaling, and I/O projection.
